@@ -1,0 +1,7 @@
+duckdb
+pandas
+flet
+python-dotenv
+pymysql
+oracledb
+psycopg2-binary
